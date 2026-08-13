@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-Native Hiring Landscape</title>
+<meta name="description" content="A searchable, comparable overview of HR & hiring tools competing in AI-fluency assessment, hiring-fraud detection, and AI-native interviewing.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>AI-Native Hiring Landscape</h1>
+      <p class="subtitle">A searchable overview of HR &amp; hiring tools that test, verify, or screen for AI fluency and hiring integrity — website, slogan, pricing, target market, and product stack for each.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Search and filter">
+      <div class="control-row">
+        <input id="search" type="search" placeholder="Search by name, slogan, target market, or feature…" aria-label="Search tools">
+        <select id="category-filter" aria-label="Filter by segment">
+          <option value="">All segments</option>
+        </select>
+        <div class="view-toggle" role="tablist" aria-label="View mode">
+          <button id="view-cards" class="toggle-btn active" role="tab" aria-selected="true">Database</button>
+          <button id="view-grid" class="toggle-btn" role="tab" aria-selected="false">Comparison Grid</button>
+        </div>
+      </div>
+      <p class="result-count" id="result-count"></p>
+    </section>
+
+    <section id="cards-view" class="view-panel">
+      <div id="cards-container" class="cards-grid"></div>
+    </section>
+
+    <section id="grid-view" class="view-panel" hidden>
+      <div class="grid-scroll">
+        <table id="comparison-table" class="comparison-table">
+          <thead>
+            <tr>
+              <th class="sticky-col">Tool</th>
+              <th>Segment</th>
+              <th>Slogan</th>
+              <th>Pricing</th>
+              <th>Target Market</th>
+              <th>Specification</th>
+              <th>Product Stack</th>
+            </tr>
+          </thead>
+          <tbody id="grid-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p id="empty-state" class="empty-state" hidden>No tools match your search.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Data compiled from public sources (company websites, pricing pages, press coverage) as of August 2026. Pricing and positioning change frequently — verify directly with each vendor before relying on this for a purchasing decision. See <code>data/tools.json</code> for source notes per entry.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

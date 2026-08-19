@@ -43,4 +43,4 @@ No build step is needed — the page reads the JSON file directly at load time.
 
 ## Data provenance
 
-Compiled from Casuro's internal GTM playbooks (competitor landscape sections) plus live web research on each company's own site as of August 2026. Pricing, positioning, and even company existence (see the `LupaHire` entry) shift quickly in this space — treat this as a directional snapshot, not a live feed, and verify anything decision-relevant directly with the vendor. Each entry's `sourceNotes` field flags what's officially confirmed vs. third-party-estimated vs. unconfirmed.
+Compiled from Casuro's internal GTM playbooks (competitor landscape sections) plus live web research on each company's own site as of August 2026. Pricing, positioning, and even company existence shift quickly in this space — treat this as a directional snapshot, not a live feed, and verify anything decision-relevant directly with the vendor. Each entry's `sourceNotes` field flags what's officially confirmed vs. third-party-estimated vs. unconfirmed.

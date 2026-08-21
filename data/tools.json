@@ -1527,16 +1527,25 @@
     "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Not hiring-specific; primarily serves contact centers and banking."
   },
   {
-    "name": "Pymetrics (now Harver)",
-    "domain": "pymetrics.ai",
+    "name": "Harver",
+    "domain": "harver.com",
     "website": "https://harver.com/",
-    "slogan": "N/A — pymetrics no longer operates as an independent brand",
+    "slogan": "Hire top talent faster with predictive assessments and automated solutions",
     "productStack": [
-      "AI behavioral/soft-skills assessments (neuroscience-based games)",
-      "Now integrated into Harver's talent assessment suite"
+      "AI Candidate Scoring",
+      "Behavioral/Soft-Skills Assessments (neuroscience-based games, via pymetrics acquisition)",
+      "Aptitude Testing",
+      "Personality Testing",
+      "Skills Assessment",
+      "AI PREVAIL (AI readiness assessment for TA and employee development)",
+      "Video Interviewing",
+      "Interview Scheduling",
+      "Candidate Comparison & Bias Detection",
+      "Reference Checking",
+      "Reporting & Visual Analytics"
     ],
-    "category": "Assessment Platform (Acquired)",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Acquired by Harver in August 2022; pymetrics technology now part of Harver's platform."
+    "category": "Assessment Platform",
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Acquired pymetrics in August 2022; pymetrics behavioral AI technology integrated into Harver's platform."
   },
   {
     "name": "Talview",

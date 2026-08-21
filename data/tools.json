@@ -648,7 +648,9 @@
       "Onboarding"
     ],
     "category": "Assessment Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Mid-market and enterprise HR teams and hiring managers (companies from ~50 to 5,000+ employees) across industries who want to reduce mis-hires and turnover by integrating behavioral data into hiring, management, and team-building decisions.",
+    "specification": "A talent optimization platform built on 70+ years of behavioral science that runs the PI Behavioral Assessment to set a behavioral 'target' for a role, then scores and ranks candidates against it, while also providing relationship guides and team-development analytics via 97+ ATS/HRIS integrations."
   },
   {
     "name": "Workable",
@@ -667,7 +669,9 @@
       "270+ Integrations"
     ],
     "category": "ATS / Recruiting Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Recruiting teams at small and mid-sized businesses that need an all-in-one ATS with proactive outbound sourcing and screening rather than juggling multiple point solutions.",
+    "specification": "An AI-powered applicant tracking system with an embedded autonomous AI recruiting agent that turns hiring-manager input into job briefs, searches 400M+ candidate profiles to source passive candidates, sends personalized outreach, screens applicants, and delivers a scored, ready-to-interview shortlist."
   },
   {
     "name": "VidCruiter",
@@ -687,7 +691,9 @@
       "Fraud/Deepfake Detection"
     ],
     "category": "Video Interviewing",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "HR professionals at medium-to-large organizations in government, healthcare, education, and enterprise sectors that face high applicant volumes, strict compliance requirements, and need a consistent candidate experience.",
+    "specification": "A configurable video interviewing and applicant-screening platform supporting live, one-way (asynchronous), in-person, and hybrid interviews, with automated scheduling, AI-assisted transcription, fraud detection, candidate scoring, skills testing, and reference checks."
   },
   {
     "name": "Allvoices",
@@ -706,7 +712,9 @@
       "HRIS Integrations (Workday, Rippling, UKG, BambooHR, ADP)"
     ],
     "category": "Employee Relations",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Enterprise HR and Employee Relations teams managing geographically distributed workforces who need to reduce compliance risk and improve employee engagement.",
+    "specification": "An AI-native employee relations platform that centralizes anonymous reporting, case management, and workplace investigations (covering harassment complaints, performance issues, accommodation requests, and exit interviews), with an AI assistant (Vera) that helps ER teams triage and resolve cases faster."
   },
   {
     "name": "Hireflix",
@@ -723,7 +731,9 @@
       "Team Collaboration & Review"
     ],
     "category": "Video Interviewing",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Recruiters, hiring teams, and staffing/recruitment agencies at organizations of any size that want a fast, low-complexity way to replace first-round phone screens.",
+    "specification": "A one-way (asynchronous) video interviewing tool where recruiters send text or video interview questions that candidates record responses to on their own time, with customizable templates, response time limits, retake controls, SMS/email reminders, and ATS integrations."
   },
   {
     "name": "Spark Hire",
@@ -740,7 +750,9 @@
       "Recruiting Analytics"
     ],
     "category": "Video Interviewing",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "High-volume, year-round hiring teams at organizations up to roughly 500 employees that want transparent, published pricing and an all-in-one video interviewing plus ATS solution.",
+    "specification": "A video interviewing platform (one-way and live) bundled with a native applicant tracking system, offering automated reference checks, interview scheduling, predictive talent assessments, and collaborative candidate evaluation tools."
   },
   {
     "name": "Jobma",
@@ -760,7 +772,9 @@
       "Multi-language Support (16 languages)"
     ],
     "category": "Video Interviewing / Assessment",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Mid-sized to large enterprises across technology, healthcare, education, and professional services that need to eliminate screening bottlenecks and speed up structured, data-backed candidate evaluation at scale.",
+    "specification": "An AI-powered video interviewing platform (one-way and live) that auto-generates interview questions from job descriptions, scores candidates on communication and answer relevance, provides AI proctoring to flag suspicious behavior, and offers multilingual transcription plus a conversational AI bot for candidate assistance."
   },
   {
     "name": "Karat",
@@ -776,7 +790,9 @@
       "Karat Qualify"
     ],
     "category": "Technical Interviewing",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Engineering leaders and talent acquisition teams at technology companies — from startups to global enterprises — who want to offload first-round technical screening from their own engineers.",
+    "specification": "An 'interviewing-as-a-service' platform ('Interviewing Cloud') that provides trained, engineer-staffed interviewers (supplemented by AI-native scenarios) to conduct standardized first-round technical interviews for software engineering candidates on a company's behalf, producing consistent, structured evaluation data."
   },
   {
     "name": "Ribbon",
@@ -793,7 +809,9 @@
       "Enterprise Security (SOC 2, GDPR, SSO)"
     ],
     "category": "AI-Native Interviewing / Screening Infra",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "High-volume, high-turnover employers (retail, hospitality, logistics, call centers) and staffing/recruitment agencies where recruiters cannot manually phone-screen every applicant.",
+    "specification": "An AI recruiter that conducts automated candidate interviews via voice, email, and SMS at any volume 24/7, scoring and ranking every applicant across 10+ languages, and integrating with 45+ ATS platforms so recruiters only review top-ranked candidates."
   },
   {
     "name": "ZipRecruiter",
@@ -809,7 +827,9 @@
       "Employer Candidate Ranking Tools"
     ],
     "category": "Job Marketplace / Sourcing",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Employers of all sizes (SMB, mid-market, and enterprise) — especially restaurants, retail, home services, clinics, logistics, and construction — paired with job seekers ranging from hourly workers to skilled professionals.",
+    "specification": "A U.S.-focused online employment marketplace that lets employers post jobs distributed to 100+ job boards and uses an AI 'smart matching' algorithm to proactively surface and rank quality candidates, while job seekers search and apply for free."
   },
   {
     "name": "Jack & Jill",
@@ -821,7 +841,9 @@
       "Jill (AI agent for recruiters): AI recruiting agent, candidate network access, bias reporting"
     ],
     "category": "AI Recruiting Agent / Job Search",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Fast-growing companies and hiring teams seeking warm, pre-matched candidate introductions, paired with individual professional job seekers who want a conversational alternative to resume-based job searching.",
+    "specification": "A two-sided conversational AI recruiting platform with 'Jack,' an AI career agent that interviews job seekers to build a rich profile and searches millions of jobs daily, and 'Jill,' an employer-side agent that matches role requirements against candidate profiles to produce direct introductions."
   },
   {
     "name": "Criteria Corp",
@@ -834,7 +856,9 @@
       "Develop: Weekly Check-ins, TEAMscan, Coach Bo"
     ],
     "category": "Assessment Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Mid-market to enterprise organizations (50+ employees), particularly in financial services, healthcare, manufacturing, and customer service, that need legally defensible, bias-reducing hiring methodology.",
+    "specification": "A pre-employment assessment platform offering a portfolio of validated aptitude, personality, risk, skills, and emotional-intelligence tests plus video interviewing, integrated into a candidate pipeline management tool with automated communication and a Talent Insights module."
   },
   {
     "name": "Bullhorn",
@@ -851,7 +875,9 @@
       "Middle Office"
     ],
     "category": "ATS / Recruiting Platform (Staffing Agencies)",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Staffing and recruitment agencies of all sizes that need to manage the three-way relationship between candidates, job orders, and client accounts.",
+    "specification": "A combined applicant tracking system (ATS) and CRM purpose-built for staffing agencies, tracking candidates through sourcing, resume parsing, interviews, and placements while simultaneously managing client relationships and business-development pipeline, with AI-powered job-order matching."
   },
   {
     "name": "Rippling",
@@ -866,7 +892,9 @@
       "Rippling AI"
     ],
     "category": "HR / IT / Finance Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Mid-sized to large, fast-growing, remote/hybrid businesses that want a single system to unify HR, IT, and Finance operations rather than stitching together separate point tools.",
+    "specification": "An all-in-one workforce management platform that runs payroll, benefits, recruiting, and time/attendance (HR); device management, software provisioning, and security oversight (IT); and spend management, corporate cards, travel, and bill pay (Finance) from one employee record."
   },
   {
     "name": "BambooHR",
@@ -885,7 +913,9 @@
       "Bamboo AI"
     ],
     "category": "HR Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Small and medium-sized businesses (HR teams and people leaders) across virtually all industries, with 34,000+ customers in 190 countries.",
+    "specification": "An all-in-one HR management platform covering employee records, hiring/onboarding, time-off tracking, performance management, reporting, benefits administration, and payroll in a single system."
   },
   {
     "name": "Recruit CRM",
@@ -906,7 +936,9 @@
       "Reporting & Analytics"
     ],
     "category": "ATS / CRM (Staffing Agencies)",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Recruitment and executive search agencies and staffing firms (not internal talent acquisition teams) in 100+ countries.",
+    "specification": "A combined ATS and CRM built for agency recruiters that parses resumes with AI, matches candidates, manages deal/client pipelines, and automates sourcing, outreach, and invoicing via a Chrome extension and 5,000+ integrations."
   },
   {
     "name": "Pinpoint",
@@ -926,7 +958,9 @@
       "Reporting"
     ],
     "category": "ATS / Recruiting Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Mid-market to enterprise in-house talent acquisition teams managing multiple, distinct hiring streams (e.g., corporate, deskless/frontline, early-career, executive) across industries.",
+    "specification": "An applicant tracking system that lets organizations run separate branded workflows, permissions, and reporting per hiring stream while unifying career sites, sourcing, interview scheduling, background/reference checks, and offer management in one platform."
   },
   {
     "name": "Ashby",
@@ -941,7 +975,9 @@
       "AI Features"
     ],
     "category": "ATS / Recruiting Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Fast-growing, tech-forward startups, growth-stage companies, and enterprises with sophisticated hiring needs (e.g., Notion, Snowflake, Shopify, Ramp, Linear).",
+    "specification": "An all-in-one recruiting platform that combines ATS, interview scheduling, sourcing/CRM, and analytics with embedded AI, designed for data-driven, scalable hiring workflows."
   },
   {
     "name": "Greenhouse",
@@ -958,7 +994,9 @@
       "Reporting & Analytics"
     ],
     "category": "ATS / Recruiting Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Mid-market to large enterprise internal talent acquisition teams, particularly hyper-growth companies scaling past spreadsheets, prioritizing structured, DE&I-conscious hiring (7,000+ customers).",
+    "specification": "A hiring platform (ATS plus onboarding and sourcing tools) that structures the recruiting process end-to-end with AI-assisted sourcing and screening, scorecards, and 500+ integrations to make hiring decisions measurable and consistent."
   },
   {
     "name": "Lever",
@@ -975,7 +1013,9 @@
       "Integrations (HRIS, sourcing, assessments, background checks)"
     ],
     "category": "ATS / Recruiting Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Startups, mid-sized companies, and enterprises needing structured hiring across multiple teams, roles, or locations (5,000+ customers including Netflix, KPMG, Spotify).",
+    "specification": "LeverTRM combines ATS and CRM functionality in one system, letting talent teams manage active applicants while also building and nurturing long-term candidate pipelines, with embedded AI and built-in analytics."
   },
   {
     "name": "iCIMS",
@@ -992,7 +1032,9 @@
       "Integrations Marketplace"
     ],
     "category": "ATS / Recruiting Platform (Enterprise)",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Large enterprises and HR departments hiring at high volume (500+ hires/year) in industries like tech, retail, and healthcare (4,000+ customers including Target, Microsoft, Uber, UPS).",
+    "specification": "The iCIMS Talent Cloud is an enterprise-grade ATS and recruitment marketing suite with AI-driven resume screening, candidate matching, and interview scheduling, plus 800+ pre-built integrations to HR, payroll, and background-check systems."
   },
   {
     "name": "Deel",
@@ -1010,7 +1052,9 @@
       "Deel Talent / Compensation"
     ],
     "category": "Global HR / EOR Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Companies of all sizes (SMB to enterprise, 40,000+ customers) expanding or managing distributed teams across 150+ countries without setting up local legal entities.",
+    "specification": "A global people-management platform that acts as Employer of Record to hire and pay international employees and contractors compliantly, while also handling global payroll, benefits, HR administration, and device/IT management from one system."
   },
   {
     "name": "Juicebox (PeopleGPT)",
@@ -1025,7 +1069,9 @@
       "Talent Insights"
     ],
     "category": "AI Sourcing / Recruiting Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Tech recruiters, staffing/recruiting agencies, and startup hiring teams from Fortune 500s to boutique firms sourcing hard-to-find talent.",
+    "specification": "An AI sourcing platform (PeopleGPT) that turns plain-language descriptions of a desired candidate into ranked search results across 800M+ profiles from 30+ sources, plus outreach agents and integrations with 41 ATS and 21 CRM platforms."
   },
   {
     "name": "JazzHR",
@@ -1042,7 +1088,9 @@
       "Integrations"
     ],
     "category": "ATS / Recruiting Platform (SMB)",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Small businesses and lean HR/hiring teams (not suited to large enterprises), with 6,500+ customers.",
+    "specification": "A simplified applicant tracking system covering job posting, candidate organization, structured interviews/assessments, AI-assisted candidate matching, and e-signature offer letters, built to be easy to deploy without enterprise-level complexity."
   },
   {
     "name": "Wellfound",
@@ -1056,7 +1104,9 @@
       "Candidate Marketplace / Talent Profiles"
     ],
     "category": "Job Marketplace / Sourcing (Startups)",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Startups (27,000+, from seed to Series C+) hiring tech talent, and mid-to-senior tech professionals (engineers, PMs, designers, data scientists) seeking startup roles.",
+    "specification": "A startup-focused hiring marketplace and job board (formerly AngelList Talent) that lets companies post free job listings, source candidates via AI agents, or use a done-for-you recruiting service (Autopilot), while candidates browse salary-and-equity-transparent listings."
   },
   {
     "name": "loopCV",
@@ -1073,7 +1123,9 @@
       "Interview Preparation"
     ],
     "category": "Job Search Automation (Candidate-facing)",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Individual job seekers, including graduates, career changers, and remote job hunters, who want to apply to large numbers of jobs with minimal manual effort.",
+    "specification": "A job-search automation tool that scans 30+ job boards, matches listings to a user's CV and preferences, tailors CV keywords per posting, and automatically submits applications, tracking outcomes like email opens and reply rates."
   },
   {
     "name": "Lazy Apply",
@@ -1090,7 +1142,9 @@
       "LinkedIn Optimization Tools"
     ],
     "category": "Job Search Automation (Candidate-facing)",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Individual job seekers in the US and Canada who prioritize application volume and speed over per-application tailoring.",
+    "specification": "A Chrome extension that auto-fills and submits 'Easy Apply' job applications on sites like LinkedIn and Indeed in bulk, using an AI (Job GPT) to answer screening questions, draft cover letters, and send referral emails."
   },
   {
     "name": "Cluely",
@@ -1108,7 +1162,9 @@
       "Desktop app"
     ],
     "category": "Interview Cheating / AI Assistance Tool",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Job seekers (especially preparing for technical interviews), sales professionals, and other meeting participants who want real-time AI assistance during live calls.",
+    "specification": "A desktop AI assistant that listens to live audio and reads the screen during interviews, sales calls, or meetings, then surfaces real-time answers, talking points, and suggestions through an overlay designed to be hidden from screen-share capture."
   },
   {
     "name": "Interview Coder",
@@ -1124,7 +1180,9 @@
       "Domain-specific fine-tuned AI models"
     ],
     "category": "Interview Cheating / AI Assistance Tool",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Individual job seekers and software engineers preparing for or actively taking technical/coding interviews at tech companies.",
+    "specification": "A desktop app that captures coding interview questions from the screen via a keyboard shortcut and streams an AI-generated solution with step-by-step reasoning and Big-O analysis to an invisible on-screen overlay that stays hidden during screen sharing."
   },
   {
     "name": "Leet Code Wizard",
@@ -1140,7 +1198,9 @@
       "Problem database and interview prep blog"
     ],
     "category": "Interview Cheating / AI Assistance Tool",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Individual job seekers and software engineers who want live help solving algorithm problems during coding interviews and phone screens.",
+    "specification": "An invisible desktop app that recognizes LeetCode-style problems from the screen, generates candidate algorithms and full code solutions, and can complete or fix partially written code, operated via undetectable hotkeys."
   },
   {
     "name": "Final Round AI",
@@ -1157,7 +1217,9 @@
       "Job search tools"
     ],
     "category": "Interview Cheating / AI Assistance Tool",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Individual job seekers preparing for and taking technical, behavioral, system-design, and case interviews, across desktop and mobile.",
+    "specification": "An AI interview assistant that listens/watches live interviews and generates real-time answer suggestions, talking points, and coding solutions through a stealth desktop overlay, plus post-interview transcripts and performance analytics."
   },
   {
     "name": "LockedIn AI",
@@ -1174,7 +1236,9 @@
       "Career Toolkit (resume, job search, community)"
     ],
     "category": "Interview Cheating / AI Assistance Tool",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Individual job seekers preparing for online, phone, and virtual interviews, as well as professionals wanting live support in meetings or presentations.",
+    "specification": "A real-time AI copilot that transcribes interview audio and on-screen coding questions, then generates spoken-answer suggestions and step-by-step technical solutions within about a second, running in a stealth mode invisible to video-conferencing software."
   },
   {
     "name": "SeekOut",
@@ -1192,7 +1256,9 @@
       "Labor market intelligence"
     ],
     "category": "AI Sourcing / Talent Intelligence",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Talent acquisition teams and recruiters at enterprises and high-growth companies (750+ organizations including Fortune 500s) hiring for GTM, engineering, and other business-critical roles.",
+    "specification": "An agentic AI recruiting platform that searches and matches candidates across 1B+ profiles, screens inbound applicants, automates personalized outreach, rediscovers past candidates, and surfaces labor-market insights."
   },
   {
     "name": "HireEZ",
@@ -1210,7 +1276,9 @@
       "EZ Agent (agentic AI)"
     ],
     "category": "AI Sourcing / Recruiting Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Recruiting and talent acquisition teams at enterprises (70+ Fortune 500 companies) that already run an existing ATS and want to automate sourcing and engagement on top of it.",
+    "specification": "An agentic AI recruiting platform that layers on top of a company's existing ATS to autonomously source candidates from millions of profiles and job boards, screen resumes, run voice-AI candidate outreach, and automate interview scheduling and pipeline analytics."
   },
   {
     "name": "GoPerfect",
@@ -1226,7 +1294,9 @@
       "Autopilot goal-based automation"
     ],
     "category": "AI Sourcing / Recruiting Agent",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Recruiting teams and recruitment/staffing agencies at companies of varying sizes that use ATS platforms like Greenhouse, Lever, or Workday.",
+    "specification": "An autonomous AI recruiting agent that sources candidates across 800M+ profiles and screens every inbound applicant with explainable 1-5 scoring, learning from each hiring team's approve/skip decisions to continuously refine candidate fit."
   },
   {
     "name": "Boardy",
@@ -1241,7 +1311,9 @@
       "Thread management and follow-up coordination"
     ],
     "category": "AI Networking / Recruiting",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Founders, investors, and professionals seeking warm introductions and networking connections (business/startup ecosystem, not core recruiting/hiring).",
+    "specification": "An AI 'superconnector' reachable by phone call that has a conversation about the caller's goals and background, then uses its network and compatibility matching to make double-opt-in introductions to relevant people."
   },
   {
     "name": "Paradox",
@@ -1258,7 +1330,9 @@
       "Conversational Events"
     ],
     "category": "Conversational AI / Recruiting",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Enterprise talent acquisition teams in high-volume hiring industries such as retail, healthcare, hospitality, and manufacturing (e.g., Chipotle, GM, 7-Eleven).",
+    "specification": "A conversational AI hiring assistant (Olivia) that automates candidate screening, interview scheduling, FAQ answering, offer creation, and onboarding via SMS, web chat, and WhatsApp in 100+ languages, integrating with ATS platforms like Workday and SAP SuccessFactors."
   },
   {
     "name": "GoodTime",
@@ -1276,7 +1350,9 @@
       "GoodTime Meet"
     ],
     "category": "Interview Scheduling / Coordination",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Enterprise recruiting coordinators and talent acquisition teams managing complex, high-volume, or global interview logistics (customers include Databricks, Aon, HubSpot, HelloFresh).",
+    "specification": "An AI-powered interview scheduling and orchestration platform (with AI agent 'Cori') that automatically selects interviewers, resolves calendar conflicts, updates and confirms interviews across time zones, and integrates with major ATS platforms."
   },
   {
     "name": "Happy Robot",
@@ -1291,7 +1367,9 @@
       "Agent builder (prompt + tools)"
     ],
     "category": "Voice AI / Automation Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Freight brokers, third-party logistics providers (3PLs), carriers, and other logistics enterprises (e.g., DHL, Uber, Kuehne+Nagel).",
+    "specification": "A voice AI platform that automates inbound and outbound phone calls for logistics operations — check calls, load updates, appointment scheduling, and freight-rate negotiation — integrating with TMS, load boards, and telephony systems."
   },
   {
     "name": "Eightfold AI",
@@ -1309,7 +1387,9 @@
       "TalentForge (custom agent-building platform)"
     ],
     "category": "Talent Intelligence Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Enterprise HR and talent management organizations across 155+ countries seeking to manage recruiting, retention, and workforce planning at scale.",
+    "specification": "A talent intelligence platform built on patented deep-learning AI and a dataset of 1.6 billion career trajectories that matches skills across candidates and employees, powers an AI-native ATS, and models workforce capabilities to anticipate talent needs and close skill gaps."
   },
   {
     "name": "Teamtailor",
@@ -1328,7 +1408,9 @@
       "450+ Integrations"
     ],
     "category": "ATS / Employer Branding",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Recruiters, HR professionals, and hiring managers primarily at small-to-mid-sized companies (used by 13,000+ companies across 90 countries).",
+    "specification": "An applicant tracking system combined with an employer-branding suite that lets teams build a no-code career site, manage job postings and paid ad spend across boards, and use AI to automate manual recruiting tasks throughout the hiring pipeline."
   },
   {
     "name": "HiBob",
@@ -1345,7 +1427,9 @@
       "Bob AI (AI-powered insights, content generation, assistant)"
     ],
     "category": "HR Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "HR heads, People Ops leaders, and CHROs at small-to-mid-market companies (roughly 100-2,000 employees) in tech, SaaS, and fintech that have outgrown basic HRIS tools but aren't ready for enterprise suites like Workday.",
+    "specification": "An all-in-one HR platform (Bob) that manages core HRIS functions, payroll, performance management, and employee engagement for hybrid and remote workforces, automating administrative HR tasks in a single system of record."
   },
   {
     "name": "Puck",
@@ -1362,7 +1446,9 @@
       "ATS integrations (Greenhouse, Lever, Ashby)"
     ],
     "category": "AI Recruiting / ATS",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Startups, small internal recruiting teams, and staffing agencies that want modern candidate screening without the cost or complexity of enterprise ATS suites.",
+    "specification": "An audio-first AI candidate screening platform where candidates complete SMS-invited phone interviews (no app, camera, or account needed); the AI grades responses and delivers recordings, transcripts, and scores into a bundled lightweight ATS and Talent CRM."
   },
   {
     "name": "Interviewer.AI",
@@ -1378,7 +1464,9 @@
       "Explainable/bias-aware AI scoring"
     ],
     "category": "AI Video Interviewing",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Enterprise hiring teams and educational institutions needing to screen and shortlist large volumes of applicants or admissions candidates quickly and consistently.",
+    "specification": "An end-to-end AI video interviewing platform that runs asynchronous video interviews and auto-scored skill tests (plus AI interviewer avatars for conversational screening), evaluating both soft and technical skills to generate AI-driven shortlisting insights."
   },
   {
     "name": "Mokka",
@@ -1393,7 +1481,9 @@
       "Candidate profile enrichment & performance prediction"
     ],
     "category": "AI Recruiting Agent",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Talent acquisition teams, consulting firms, and staffing agencies handling 50+ applicants per role that want to automate the entire top-of-funnel recruiting process.",
+    "specification": "A full-pipeline AI recruiting platform with three coordinated agents: an AI Sourcing Agent that finds and engages passive candidates across 850M+ profiles and 250+ job boards, an AI Evaluation Agent that runs structured voice/text/video pre-interviews, and an integrity agent that cross-checks resumes, LinkedIn profiles, and interview answers for discrepancies."
   },
   {
     "name": "Humanly",
@@ -1409,7 +1499,9 @@
       "HourWork (post-hire engagement for hourly workforce)"
     ],
     "category": "Conversational AI / High-Volume Hiring",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "High-volume enterprise hiring teams (e.g., retail, healthcare, service industries) needing to engage and screen large applicant pools fast.",
+    "specification": "A conversational AI recruiting platform that engages every applicant within seconds over chat, SMS, email, video, and voice, screens against custom criteria via structured interviews, and auto-schedules next steps, combined with a Talent CRM and ATS."
   },
   {
     "name": "Sonara",
@@ -1423,7 +1515,9 @@
       "Resume-to-job matching"
     ],
     "category": "Job Search Automation (Candidate-facing)",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Originally shut down Feb 2024, acquired and relaunched by BOLD."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Originally shut down Feb 2024, acquired and relaunched by BOLD.",
+    "target": "Individual job seekers (candidate-facing) who want to scale and automate their own job search.",
+    "specification": "An AI job search automation tool that scans thousands of listings daily, matches roles to a candidate's skills and preferences, auto-applies to selected jobs on the candidate's behalf, and surfaces market and salary analytics."
   },
   {
     "name": "Go Paula",
@@ -1437,7 +1531,9 @@
       "Performance-based pricing (fee only after 6-month retained hire)"
     ],
     "category": "AI Sourcing / Evidence-led Recruiting",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Recruiting and talent teams sourcing for hard-to-define or niche technical roles where keyword- or title-based search fails.",
+    "specification": "An evidence-led AI sourcing tool that identifies candidates from public professional signals — GitHub projects, hackathon builds, LinkedIn posts, and Reddit/X threads — rather than matching on job titles or resume keywords."
   },
   {
     "name": "Findem",
@@ -1454,7 +1550,9 @@
       "AI Job Board / Sourcing Copilot / MCP integrations"
     ],
     "category": "Talent Intelligence / AI Sourcing",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Mid-market and enterprise talent acquisition and workforce planning teams wanting talent intelligence and agentic sourcing automation in one platform.",
+    "specification": "A unified AI talent intelligence platform built on a proprietary '3D data model' spanning 850M+ profiles that performs attribute-based candidate sourcing, intelligent screening against verified career context, personalized outreach campaigns, and interview scheduling."
   },
   {
     "name": "Gem",
@@ -1472,7 +1570,9 @@
       "Integrations with existing recruiting tools"
     ],
     "category": "ATS / AI Recruiting Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Enterprise and mid-market recruiting teams wanting an AI-native, all-in-one platform to replace disconnected ATS, CRM, and sourcing point solutions.",
+    "specification": "An AI-first recruiting platform that unifies ATS, CRM, sourcing (800M+ profiles), scheduling, and analytics, with AI built into every workflow — automated application review, fraud/risk flagging, candidate matching, and interview summarization."
   },
   {
     "name": "Skima AI",
@@ -1492,7 +1592,9 @@
       "Integrations with 130+ ATS systems"
     ],
     "category": "AI Resume Parsing / Recruiting",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Recruiters, staffing agencies, and enterprises that want an AI screening layer added on top of their existing ATS rather than a replacement.",
+    "specification": "An AI recruiting intelligence layer that parses resumes into 200+ structured data points (with OCR, 99%+ accuracy), produces explainable AI Match Scores and multi-dimensional candidate tagging, and integrates with 130+ ATS, CRM, and HRIS platforms."
   },
   {
     "name": "Corsound AI",
@@ -1507,7 +1609,9 @@
       "Voice Intelligence Analytics"
     ],
     "category": "Voice Biometrics / Identity Verification",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Not hiring-specific; targets banking, law enforcement, and communications security."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Not hiring-specific; targets banking, law enforcement, and communications security.",
+    "target": "Financial services, defense, government, and enterprise security/compliance teams needing strong biometric identity verification and fraud prevention.",
+    "specification": "A voice biometrics company providing real-time voice deepfake detection, voice-to-face matching and sketching, speaker verification, and speaker diarization, delivered via API for identity authentication, forensic investigation, and threat detection."
   },
   {
     "name": "Pindrop",
@@ -1524,7 +1628,9 @@
       "Deep Voice Engine"
     ],
     "category": "Voice Authentication / Deepfake Detection",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Not hiring-specific; primarily serves contact centers and banking."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Not hiring-specific; primarily serves contact centers and banking.",
+    "target": "Contact centers and enterprises in financial services, insurance, and healthcare that need to secure voice channels against fraud and impersonation.",
+    "specification": "A voice security platform (Pindrop Pulse) that detects AI-generated deepfake audio on inbound calls and in meetings within seconds, alongside voice authentication and fraud-detection capabilities for contact centers."
   },
   {
     "name": "Harver",
@@ -1545,7 +1651,9 @@
       "Reporting & Visual Analytics"
     ],
     "category": "Assessment Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Acquired pymetrics in August 2022; pymetrics behavioral AI technology integrated into Harver's platform."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026). Acquired pymetrics in August 2022; pymetrics behavioral AI technology integrated into Harver's platform.",
+    "target": "Enterprises hiring across both professional and high-volume/hourly roles that need predictive, unbiased talent assessment across the employee lifecycle.",
+    "specification": "A talent assessment and hiring platform that combines structured job-simulation assessments with pymetrics' gamified, behavioral-based soft-skills AI methodology (acquired 2022) to deliver predictive, bias-reduced screening and selection decisions."
   },
   {
     "name": "Talview",
@@ -1563,6 +1671,8 @@
       "MS Teams Copilot / Proctoring API"
     ],
     "category": "AI Interviewing / Proctoring Platform",
-    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026)."
+    "sourceNotes": "From Notion competitor overview, enriched via web research (Aug 2026).",
+    "target": "Certification bodies, universities, governments, and enterprises (500+ across 120+ countries) needing secure, scalable interviewing and high-stakes testing.",
+    "specification": "An agentic AI platform for interviewing, proctoring, and assessments that combines adaptive AI proctoring, deepfake detection, and automated screening/interview workflows to orchestrate and secure hiring, certification, and admissions processes."
   }
 ]
